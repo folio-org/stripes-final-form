@@ -14,3 +14,6 @@ The options are passed through to `FinalForm`, so any applicable form options ca
 
 This option will cause Stripes Form to do a dirty check on the form and in a case where there is unsaved data the user is prompted before navigating from the form.
 
+    {preserveWhitespace: [true *defaults to false]}
+
+By default, leading and trailing whitespace is stripped from every string value when the form is submitted. Set this option to skip that and submit values as entered.

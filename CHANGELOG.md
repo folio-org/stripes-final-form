@@ -7,6 +7,7 @@
 * Replace `eslint` v7 with `oxlint` v1 via `@folio/eslint-config-stripes` v10. Refs STRIPESFF-51.
 * Strip whitespace on submit. Refs STRIPESFF-52.
 * Restore the render behavior that was present as a side-effect prior to STRIPESFF-52.
+* Add `preserveWhitespace` form option to skip stripping whitespace on submit. Refs STRIPESFF-52.
 
 ## 9.0.0 IN PROGRESS
 
